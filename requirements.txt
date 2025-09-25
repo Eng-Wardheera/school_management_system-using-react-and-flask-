@@ -1,0 +1,29 @@
+# Core framework
+Flask==2.3.3
+Flask-Login==0.6.3
+Flask-SQLAlchemy==3.1.1
+flask-mysqldb==1.0.1
+Werkzeug==3.0.3
+
+# Data handling and ML
+pandas==2.2.1
+numpy==1.26.4
+scikit-learn==1.4.2
+pytz==2024.1
+
+# MySQL
+mysql-connector-python==8.3.0
+
+# Firebase
+firebase-admin==6.5.0
+
+# Google OAuth login
+Flask-Dance==7.0.0
+requests-oauthlib==2.0.0
+oauthlib==3.2.2
+
+# Utilities
+email-validator==2.1.1
+
+# Production server
+gunicorn==21.2.0
